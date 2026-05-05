@@ -32,6 +32,7 @@ def click(event):
             entry.insert(tk.END, "Error")
             reset_display = True
 
+
     elif btn_text in ("+", "-", "*", "/"):
         # If last result shown, continue building expression
         reset_display = False
